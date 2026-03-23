@@ -1,0 +1,21 @@
+Package: DownStationsECCC
+Type: Package
+Title: Downloading Canadian Weather Observations (hourly and daily)
+Version: 1.1.1
+Author: Hyung Eum
+Maintainer: Hyung Eum <hyung.eum@gov.ab.ca>
+Description: 
+     Automatically collecting hourly and daily climate data for a designated station ID or 
+     within a boundary(shape file) and a bounding box.
+     The ECCC station list (Station.list.CAN) and a sample of shpae file (Boundary_SHP) are avaialbe in this package.
+     To call the data, use data(Station.list.CAN) and data(Boundary_SHP).
+License: `use_mit_license()`
+Encoding: UTF-8
+LazyData: true
+Depends: 
+    R (>= 2.10)
+Imports: 
+    gstat,
+    raster,
+    sp
+RoxygenNote: 7.3.1
